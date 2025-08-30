@@ -1,0 +1,103 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RJCouriers - Menu Driven System</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+
+<header>
+<h1>RJCouriers</h1>
+<p>Fast. Reliable. Secure Courier Services.</p>
+</header>
+
+
+<nav>
+<a href="#" onclick="showSection('home')">Home</a>
+<a href="#" onclick="showSection('book')">Book Shipment</a>
+<a href="#" onclick="showSection('track')">Track Shipment</a>
+<a href="#" onclick="showSection('pricing')">Pricing</a>
+<a href="#" onclick="showSection('login')">Login</a>
+<a href="#" onclick="showSection('support')">Support</a>
+</nav>
+
+
+<!-- Home Section -->
+<section id="home" class="active">
+<h2>Welcome to RJCouriers</h2>
+<p>Your trusted partner for nationwide package deliveries.</p>
+<div class="form-box">
+<h3>Quick Track</h3>
+<input type="text" id="quickTrackId" placeholder="Enter Tracking ID">
+<button onclick="trackQuick()">Track Now</button>
+<p id="quickTrackResult"></p>
+</div>
+</section>
+
+
+<!-- Book Shipment -->
+<section id="book">
+<h2>Book a Shipment</h2>
+<div class="form-box">
+<input type="text" placeholder="Sender Name">
+<input type="text" placeholder="Receiver Name">
+<input type="text" placeholder="Pickup Address">
+<input type="text" placeholder="Delivery Address">
+<input type="number" placeholder="Package Weight (kg)">
+<button>Submit Booking</button>
+</div>
+</section>
+
+
+<!-- Track Shipment -->
+<section id="track">
+<h2>Track Shipment</h2>
+<div class="form-box">
+<input type="text" id="trackId" placeholder="Enter Tracking ID">
+<button onclick="trackShipment()">Track</button>
+<p id="trackResult"></p>
+</div>
+</section>
+
+
+<!-- Pricing -->
+<section id="pricing">
+<h2>Pricing Calculator</h2>
+<div class="form-box">
+<input type="number" id="weight" placeholder="Weight (kg)">
+<input type="number" id="distance" placeholder="Distance (km)">
+<button onclick="calculatePrice()">Calculate</button>
+<p id="priceResult"></p>
+</div>
+</section>
+
+<!-- Login -->
+<section id="login">
+<h2>Login</h2>
+<div class="form-box">
+<input type="text" placeholder="Username">
+<input type="password" placeholder="Password">
+<button>Login</button>
+</div>
+</section>
+
+
+<!-- Support -->
+<section id="support">
+<h2>Support</h2>
+<p>Email us at <b>support@rjcouriers.com</b> or call +91-1234567890</p>
+<div class="form-box">
+<textarea placeholder="Enter your query" rows="4" style="width:100%;"></textarea>
+<button>Submit Query</button>
+</div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
